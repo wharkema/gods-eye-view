@@ -1,10 +1,8 @@
 node_modules
 dist
-# Credential files. `.env` alone is not enough: Vite's loadEnv (see
-# server/standalone/vite.config.js) and scripts/setup-doctor.mjs both read the
-# full dotenv ladder — .env, .env.local, .env.<mode> and .env.<mode>.local —
-# so a key placed in any of them is live for the app. Only .env was ignored,
-# leaving the other three committable. .env.example is the tracked template.
+# Credential files: Vite's loadEnv (server/standalone/vite.config.js) and
+# scripts/setup-doctor.mjs read .env, .env.local, .env.<mode> and .env.<mode>.local.
+# .env.example is the tracked template.
 .env
 .env.*
 !.env.example
@@ -14,6 +12,8 @@ qa-shots/
 output/
 .gev-logs/
 .gev-cache/
+# Local build output, e.g. rail path packs (scripts/build-rail-paths.mjs).
+.cache/
 # Browser QA gate evidence (screenshots, console and network dumps).
 qa-artifacts/
 # Playwright MCP session logs: browser consoles can carry tokens in URLs.
@@ -21,8 +21,6 @@ qa-artifacts/
 # Local Claude Code settings and preview configs.
 .claude/
 .DS_Store
-.gstack/
-3d-models/
 pinokio/ENVIRONMENT
 pinokio/.installed
 
@@ -32,3 +30,6 @@ changelog.d/.assembling/
 # Your own camera lists (e.g. config/cctv_sources.local.json).
 # Never in git: this repo is public and they may hold private camera URLs.
 config/*.local.json
+
+# Fork-only package boundary additions (npm run check:boundaries -- --local).
+scripts/package-boundaries.local.json

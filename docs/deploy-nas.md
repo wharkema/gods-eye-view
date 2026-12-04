@@ -147,6 +147,11 @@ Nieuw in het hoofdproject, allemaal optioneel:
 | `MAPILLARY_CLIENT_TOKEN=` | straatfoto's (laag Street Level) | [mapillary.com/dashboard/developers](https://www.mapillary.com/dashboard/developers), gratis |
 | `GOOGLE_MAPS_SERVER_API_KEY=` | een aparte Google-sleutel voor de server (Places, Street View), te beperken op IP-adres | Google Cloud Console |
 | `OPENAI_API_KEY=` | spraak met OpenAI Realtime (betaald) | platform.openai.com |
+| `OPENAQ_API_KEY=` | luchtkwaliteit wereldwijd (laag Air Quality, sinds v0.4.0) | [explore.openaq.org/register](https://explore.openaq.org/register), gratis |
+| `WORLDNEWSAPI_KEY=` | lokaal nieuws in de laag News (de conflicten werken zonder sleutel) | [worldnewsapi.com/console](https://worldnewsapi.com/console/), gratis tot 50 punten per dag; de voorwaarden vragen schriftelijke toestemming om te cachen |
+| `LIVEUAMAP_API_KEY=` | extra conflictmeldingen in de laag News (betaald) | [liveuamap.com/promo/api](https://liveuamap.com/promo/api) |
+
+De nieuwe lagen Rail, Shipwrecks, Wildlife Sightings en de drone-restricties hebben geen sleutel nodig.
 
 `HOST`, `PORT`, `GEV_SELF_HOSTING`, `GEV_ALLOWED_HOSTS`, de cookie-instellingen en `APP_TRUST_PROXY` zet
 `deploy/compose.nas.yaml` al goed; die hoef je niet in te vullen.
