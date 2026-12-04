@@ -4670,6 +4670,6 @@
   "⚠️ Not renting": "⚠️ 暫停租車",
   "⚠️ Not returning": "⚠️ 暫停還車",
   "🚲 {bikes} avail · {docks} docks · {capacity} cap": "🚲 可用 {bikes} · 車樁 {docks} · 容量 {capacity}",
-  "Log out": "登出",
-  "Log out ({user})": "登出 ({user})"
+  "Log out": "退出登錄",
+  "Log out ({user})": "退出登錄 ({user})"
 }

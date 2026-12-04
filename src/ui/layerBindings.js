@@ -138,8 +138,6 @@ export class LayerBindings {
     for (const id of [
       ...WEATHER_PANEL_LAYER_IDS.filter((id) => id !== 'air-quality'),
       'air-quality',
-      // Self-hosting fork: Map Labels (CARTO) drapes like the weather imagery.
-      'map-labels',
     ]) {
       const layer = this._dataManager?.layers?.get(id)?.module;
       if (typeof layer?.attachShellServices !== 'function') continue;
